@@ -18,7 +18,7 @@ export interface MenuItemDoc {
   descriptionEn: string
   descriptionTr: string
   price: number
-  category: 'meze' | 'grill' | 'signature' | 'dessert' | 'drinks'
+  category: 'meze' | 'pide' | 'lahmacun' | 'grill' | 'durum' | 'signature' | 'starter' | 'dessert' | 'drinks'
   isChefSpecial: boolean
   dietary: DietaryType
   imageUrl: string

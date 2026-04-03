@@ -10,7 +10,11 @@ type CategoryFilter = 'all' | MenuItemDoc['category']
 const CATEGORIES: { labelKey: string; value: CategoryFilter }[] = [
   { labelKey: 'menu.filter.all', value: 'all' },
   { labelKey: 'menu.filter.meze', value: 'meze' },
+  { labelKey: 'menu.filter.starter', value: 'starter' },
+  { labelKey: 'menu.filter.pide', value: 'pide' },
+  { labelKey: 'menu.filter.lahmacun', value: 'lahmacun' },
   { labelKey: 'menu.filter.grill', value: 'grill' },
+  { labelKey: 'menu.filter.durum', value: 'durum' },
   { labelKey: 'menu.filter.signature', value: 'signature' },
   { labelKey: 'menu.filter.dessert', value: 'dessert' },
   { labelKey: 'menu.filter.drinks', value: 'drinks' },
